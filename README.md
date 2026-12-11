@@ -1,6 +1,6 @@
 # Handling Database Concurrency with Entity Framework Core
 
-This repository contains a small ASP.NET Core Minimal API sample built with .NET 10, Entity Framework Core, and SQL Server to demonstrate database concurrency issues during account balance updates.
+This repository contains a small ASP.NET Core Minimal API sample built with .NET 11, Entity Framework Core, and SQL Server to demonstrate database concurrency issues during account balance updates.
 
 The application exposes two endpoints for bank account operations:
 
